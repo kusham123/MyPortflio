@@ -6,7 +6,7 @@ const Layout = ({children})=> {
   return (
     <div>
       <Navbar />
-       <main className='p-10 m-6 bg-slate-100'>
+       <main className="min-h-screen bg-[#0d1b2a] text-white flex flex-col">
         {children}
        </main>
       <Footer />
